@@ -1,0 +1,6 @@
+{
+  "name": "Conquest Runner",
+  "description": "Real-world GPS running territory conquest game. Run, capture territories, defend, and dominate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
